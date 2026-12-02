@@ -6,6 +6,7 @@ interface PreviewProps {
   /** Markdown source to render */
   markdown: string;
   /** Optional error handler */
+// small cleanup
   onError?: (error: Error) => void;
 }
 
