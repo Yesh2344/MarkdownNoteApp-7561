@@ -1,6 +1,7 @@
 import React from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
 import '@testing-library/jest-dom';
+// tiny readability tweak
 import App from '@/App';
 
 // Mock localStorage to avoid side effects
