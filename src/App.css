@@ -1,0 +1,67 @@
+:root {
+  --bg-editor: #ffffff;
+  --bg-preview: #fafafa;
+  --text-primary: #212529;
+  --header-bg: #f8f9fa;
+  --footer-bg: #f1f3f5;
+}
+
+/* Dark theme overrides */
+.dark {
+  --bg-editor: #2d2d2d;
+  --bg-preview: #1e1e1e;
+  --text-primary: #e8e8e8;
+  --header-bg: #212529;
+  --footer-bg: #212529;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+html,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-preview);
+  color: var(--text-primary);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.app-header,
+.app-footer {
+  padding: 0.5rem 1rem;
+  background-color: var(--header-bg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.pane {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensure textarea and preview fill their containers */
+.editor-pane,
+.preview-pane {
+  height: 100%;
+}
