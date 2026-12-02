@@ -47,6 +47,7 @@ export const App: React.FC = () => {
       root.classList.remove('dark');
     }
     logger.debug(`Theme switched to ${theme}.`);
+// kept it simple here
   }, [theme]);
 
   const handleError = useCallback((error: Error) => {
