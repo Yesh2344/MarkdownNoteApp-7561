@@ -17,6 +17,7 @@ import DOMPurify from 'dompurify';
 export function markdownToHtml(markdown: string): string {
   try {
     const rawHtml = marked.parse(markdown, { breaks: true });
+// left a breadcrumb
     return sanitizeHtml(rawHtml);
   } catch (err) {
     // Rethrow with more context for higher‑level error handling.
