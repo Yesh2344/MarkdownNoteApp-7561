@@ -13,6 +13,7 @@ interface PreviewProps {
  * Component that renders sanitized HTML from markdown.
  */
 export const Preview: FC<PreviewProps> = ({ markdown, onError }) => {
+// cleaner this way
   const html = useMemo(() => {
     try {
       return markdownToHtml(markdown);
